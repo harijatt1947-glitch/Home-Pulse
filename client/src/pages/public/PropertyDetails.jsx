@@ -5,7 +5,7 @@ import { useStore } from '../../store.jsx';
 import { AGENTS } from '../../data/listings.js';
 import { UNITS, convertSize, fullPrice, purposeLabel, initials } from '../../lib/format.js';
 import { Button, Field, Modal, Empty, Status, cx } from '../../components/ui.jsx';
-import PropertyCard, { FavouriteButton } from '../../components/PropertyCard.jsx';
+import PropertyCard, { FavouriteButton, mapLink } from '../../components/PropertyCard.jsx';
 import PinMap from '../../components/PinMap.jsx';
 
 const NEARBY = [
@@ -207,6 +207,7 @@ export default function PropertyDetails() {
             <div className="row end">
               <FavouriteButton id={listing.id} className="fav-inline" />
               <Button variant="outline" size="sm" onClick={share}><Share2 size={14} /> Share</Button>
+              <Button to={mapLink(listing)} variant="outline" size="sm"><MapPin size={14} /> View on map</Button>
             </div>
           </div>
         </div>

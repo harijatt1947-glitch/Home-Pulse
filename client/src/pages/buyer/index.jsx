@@ -118,7 +118,7 @@ export function SavedProperties() {
         </span>
       </div>
       {list.length ? (
-        <div className="grid grid-3">{list.map((l) => <PropertyCard key={l.id} listing={l} />)}</div>
+        <div className="grid grid-3">{list.map((l) => <PropertyCard key={l.id} listing={l} showMap />)}</div>
       ) : (
         <Empty title="No saved properties" text="Explore the map and save the homes you like.">
           <Button to="/explore">Explore Properties</Button>
